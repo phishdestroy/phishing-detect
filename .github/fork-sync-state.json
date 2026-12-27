@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-26T17:50:24.931673+00:00",
+  "checked_at": "2026-12-27T06:34:26.891818+00:00",
   "upstream": "enkryptcom/phishing-detect",
   "upstream_branch": "main",
-  "upstream_commit": "94aa5b8ee41fcb15046e3eca2902ff28a3c56a22",
+  "upstream_commit": "473c101fd00641e84eb686798178b9aba5b71c1f",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
